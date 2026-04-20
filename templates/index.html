@@ -1,0 +1,66 @@
+{% extends 'base.html' %}
+
+{% block title %}Home - NLP News App{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center align-items-center min-vh-100">
+    <div class="col-lg-7 col-md-9">
+        <div class="card shadow-lg border-0" style="background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%);">
+            <div class="card-header text-center py-4" style="background: linear-gradient(90deg, #667eea 0%, #764ba2 100%); border-radius: 1rem 1rem 0 0;">
+                <h2 class="fw-bold text-white mb-1"><i class="bi bi-globe2"></i> NLP News App</h2>
+                <p class="text-white-50 mb-0">Context-Aware News Translation & Summarization</p>
+            </div>
+            <div class="card-body p-4">
+                <form method="POST" enctype="multipart/form-data">
+                    <div class="mb-3">
+                        <label for="url" class="form-label fw-semibold"><i class="bi bi-link-45deg"></i> Website URL</label>
+                        <input type="url" class="form-control rounded-pill" id="url" name="url" placeholder="https://example.com/article">
+                    </div>
+                    <div class="text-center my-2 fw-bold text-secondary">OR</div>
+                    <div class="mb-3">
+                        <label for="text" class="form-label fw-semibold"><i class="bi bi-file-earmark-text"></i> Article Text</label>
+                        <textarea class="form-control rounded-4" id="text" name="text" rows="6" placeholder="Paste your news article here..."></textarea>
+                    </div>
+                    <div class="mb-3">
+                        <label for="file" class="form-label fw-semibold"><i class="bi bi-upload"></i> Or Upload .txt File</label>
+                        <input type="file" class="form-control rounded-pill" id="file" name="file" accept=".txt">
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="target_lang" class="form-label fw-semibold"><i class="bi bi-translate"></i> Target Language</label>
+                            <select class="form-select rounded-pill" id="target_lang" name="target_lang">
+                                <option value="fr">French</option>
+                                <option value="es">Spanish</option>
+                                <option value="de">German</option>
+                                <option value="it">Italian</option>
+                                <option value="hi">Hindi</option>
+                                <option value="zh">Chinese</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="topic" class="form-label fw-semibold"><i class="bi bi-lightbulb"></i> Topic</label>
+                            <select class="form-select rounded-pill" id="topic" name="topic">
+                                <option value="auto">Auto-Detect</option>
+                                <option value="politics">Politics</option>
+                                <option value="sports">Sports</option>
+                                <option value="finance">Finance</option>
+                                <option value="technology">Technology</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="translate_stage" class="form-label fw-semibold"><i class="bi bi-arrow-repeat"></i> Translation Stage</label>
+                        <select class="form-select rounded-pill" id="translate_stage" name="translate_stage">
+                            <option value="after">Translate After Summarization</option>
+                            <option value="before">Translate Before Summarization</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100 rounded-pill py-2 fs-5 shadow-sm"><i class="bi bi-play-circle"></i> Process Article</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

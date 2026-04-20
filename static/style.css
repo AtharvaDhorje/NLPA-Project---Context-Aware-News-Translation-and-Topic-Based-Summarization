@@ -1,0 +1,93 @@
+body {
+    background: linear-gradient(120deg, #e0e7ff 0%, #f8fafc 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+}
+
+.navbar {
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 8px rgba(102, 126, 234, 0.08);
+    border-radius: 0 0 1rem 1rem;
+}
+
+.card {
+    box-shadow: 0 6px 24px rgba(102, 126, 234, 0.10);
+    border-radius: 1rem;
+    border: none;
+}
+
+.card-header {
+    border-radius: 1rem 1rem 0 0 !important;
+    font-size: 1.1rem;
+}
+
+.gradient-text {
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+}
+
+textarea, .form-control, .form-select {
+    border-radius: 1.5rem;
+    font-size: 1.05rem;
+}
+
+.form-label {
+    font-size: 1.08rem;
+}
+
+.btn-primary, .btn-secondary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    padding: 12px 0;
+    font-weight: 600;
+    transition: box-shadow 0.2s;
+    box-shadow: 0 2px 8px rgba(102, 126, 234, 0.10);
+}
+
+.btn-primary:hover, .btn-secondary:hover {
+    background: linear-gradient(135deg, #5a6fd6 0%, #6a4190 100%);
+    box-shadow: 0 4px 16px rgba(102, 126, 234, 0.18);
+}
+
+.btn-secondary {
+    background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);
+    color: #333;
+    border: none;
+}
+
+.alert {
+    border-radius: 1rem;
+    font-size: 1.05rem;
+}
+
+.min-vh-100 {
+    min-height: 100vh !important;
+}
+
+.fw-bold {
+    font-weight: 700 !important;
+}
+
+.rounded-top-4 {
+    border-top-left-radius: 1.5rem !important;
+    border-top-right-radius: 1.5rem !important;
+}
+
+.rounded-pill {
+    border-radius: 2rem !important;
+}
+
+.rounded-4 {
+    border-radius: 1.5rem !important;
+}
+
+.shadow-sm {
+    box-shadow: 0 2px 8px rgba(102, 126, 234, 0.10) !important;
+}
+
+.shadow {
+    box-shadow: 0 6px 24px rgba(102, 126, 234, 0.10) !important;
+}
